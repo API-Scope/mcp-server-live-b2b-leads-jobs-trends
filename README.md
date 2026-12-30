@@ -8,6 +8,8 @@
 
 ## Overview
 
+> **Installable MCP server (stdio + Docker + Glama):** See [API-Scope/api-scope-mcp](https://github.com/API-Scope/api-scope-mcp) for the standalone installable Python/Docker package.
+
 Connect Claude Desktop, Cursor & ChatGPT to 495K+ ATS jobs, 15.8K+ stores, Google Ads & 40-geo Trends via MCP.
 
 - **Zero dependencies** (`urllib.request`, `argparse`, `csv`, `json` — Python 3.9+ stdlib only)
